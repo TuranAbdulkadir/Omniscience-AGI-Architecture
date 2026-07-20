@@ -1,0 +1,9 @@
+build/
+omniscience
+omniscience.exe
+*.so
+*.dll
+*.cu
+.vscode/
+.idea/
+.DS_Store
